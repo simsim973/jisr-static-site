@@ -1,4 +1,0 @@
-# HTTrack Website Copier Cookie File
-# This file format is compatible with Netscape cookies
-www.jisrinvest.com	TRUE	/	FALSE	1999999999	crumb	Be3+ZPny3aG5MTAxYTVhZGRlYjY0Y2M5MjA5YjA0ZjA3OTI3MTZk
-

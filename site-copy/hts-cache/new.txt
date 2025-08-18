@@ -1,8 +1,0 @@
-date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
-01:03:38	437/437	---M-Z	200	added ('OK')	text/plain	date:Wed,%2013%20Aug%202025%2008:03:37%20GMT	https://www.jisrinvest.com/robots.txt		(from )
-01:03:39	124514/124514	---MCZ	200	added ('OK')	text/html	etag:W/%22d1b8560afdb63d09a5796acc80a89341--gzip%22	https://www.jisrinvest.com/	./site-copy/www.jisrinvest.com/index.html	(from )
-01:03:40	192235/192235	---MCZ	200	added ('OK')	text/html	date:Wed,%2013%20Aug%202025%2008:03:39%20GMT	https://www.jisrinvest.com/cart	./site-copy/www.jisrinvest.com/cart.html	(from https://www.jisrinvest.com/)
-01:03:40	0/0	---M--	302	error ('Found')	text/html	etag:W/%22cd2e3b1a51db66721be5847566a4b040%22	https://www.jisrinvest.com/about-1	./site-copy/www.jisrinvest.com/about-1.1.delayed	(from https://www.jisrinvest.com/)
-01:03:42	94338/94338	---MCZ	200	added ('OK')	text/html	etag:W/%224cfa2095351f2592aa14c2ae17133888--gzip%22	https://www.jisrinvest.com/what-we-do	./site-copy/www.jisrinvest.com/what-we-do.html	(from https://www.jisrinvest.com/)
-01:03:43	95090/95090	---MCZ	200	added ('OK')	text/html	etag:W/%22644d9d734f91f75ad5b79b13a55357fb--gzip%22	https://www.jisrinvest.com/values	./site-copy/www.jisrinvest.com/values.html	(from https://www.jisrinvest.com/)
-01:03:44	128177/128177	---MCZ	200	added ('OK')	text/html	etag:W/%22545689256956a0f63d76442da5f4af54--gzip%22	https://www.jisrinvest.com/investments	./site-copy/www.jisrinvest.com/investments.html	(from https://www.jisrinvest.com/)
